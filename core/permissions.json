@@ -1,0 +1,23 @@
+{
+  "admin": {
+    "can_read": true,
+    "can_edit": true,
+    "can_delete": true,
+    "can_share": true,
+    "can_manage_roles": true
+  },
+  "editor": {
+    "can_read": true,
+    "can_edit": true,
+    "can_delete": false,
+    "can_share": false,
+    "can_manage_roles": false
+  },
+  "viewer": {
+    "can_read": true,
+    "can_edit": false,
+    "can_delete": false,
+    "can_share": false,
+    "can_manage_roles": false
+  }
+}
