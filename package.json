@@ -2,6 +2,15 @@
   "name": "structra",
   "version": "1.0.0-alpha",
   "description": "Peer-to-peer knowledge management — Notion + GitHub + Discord in one",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/boxercentipede/structra.git"
+  },
+  "homepage": "https://github.com/boxercentipede/structra",
+  "bugs": {
+    "url": "https://github.com/boxercentipede/structra/issues"
+  },
   "main": "main.js",
   "scripts": {
     "start":   "electron .",

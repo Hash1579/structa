@@ -2,6 +2,10 @@
 
 Peer-to-peer knowledge management — Notion + GitHub + Discord in one.
 
+## License
+
+This project is open source and released under the MIT License. See [LICENSE](LICENSE) for details.
+
 ## Setup
 
 ```bash
