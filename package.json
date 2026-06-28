@@ -1,0 +1,49 @@
+{
+  "name": "structra",
+  "version": "1.0.0-alpha",
+  "description": "Peer-to-peer knowledge management — Notion + GitHub + Discord in one",
+  "main": "main.js",
+  "scripts": {
+    "start":   "electron .",
+    "dev":     "NODE_ENV=development electron .",
+    "build":   "electron-builder --win --mac --linux",
+    "build:win": "electron-builder --win",
+    "signal":  "node signaling-server/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk":  "^0.24.0",
+    "@roamhq/wrtc":       "^0.10.0",
+    "bcryptjs":           "^2.4.3",
+    "better-sqlite3":     "^9.4.3",
+    "immer":              "^10.0.4",
+    "nanoid":             "^3.3.7",
+    "simple-peer":        "^9.11.1",
+    "ws":                 "^8.16.0"
+  },
+  "devDependencies": {
+    "electron":           "^30.0.0",
+    "electron-builder":   "^24.13.3"
+  },
+  "build": {
+    "appId":       "io.structra.app",
+    "productName": "Structra",
+    "directories": { "output": "dist" },
+    "win": {
+      "target":    [{ "target": "nsis", "arch": ["x64"] }],
+      "icon":      "assets/icon.ico"
+    },
+    "mac": {
+      "target":    [{ "target": "dmg",  "arch": ["x64","arm64"] }],
+      "icon":      "assets/icon.icns"
+    },
+    "linux": {
+      "target":    [{ "target": "AppImage", "arch": ["x64"] }],
+      "icon":      "assets/icon.png"
+    },
+    "files": [
+      "main.js", "preload.js", "core/**", "renderer/dist/**",
+      "!core/**/*.test.js", "!node_modules/.cache"
+    ],
+    "extraResources": []
+  }
+}
